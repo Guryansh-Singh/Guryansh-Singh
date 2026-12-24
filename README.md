@@ -1,0 +1,18 @@
+# Hi, I'm Guryansh Singh
+
+Electronics and embedded systems projects: PCB design in KiCad, microcontroller firmware, and RTL/FPGA work in Verilog.
+
+## Hardware & Embedded Projects
+
+| Project | Description | Stack |
+| --- | --- | --- |
+| [RISC-V-ASCON](https://github.com/Gsisafk/RISC-V-ASCON) | RV32E pipelined processor with an integrated ASCON cryptographic accelerator | Verilog, Vivado |
+| [led-matrix-hourglass](https://github.com/Gsisafk/led-matrix-hourglass) | Arduino Nano + 5x7 LED matrix board and firmware with POV, hourglass and puzzle modes | KiCad, Arduino |
+| [two-in-one-stm32](https://github.com/Gsisafk/two-in-one-stm32) | Custom STM32F103C8T6 dev board with TFT, rotary encoder and RGB LED, plus menu UI firmware | KiCad, STM32 HAL |
+| [power-supply](https://github.com/Gsisafk/power-supply) | BL8530 boost power supply board with two schematic revisions | KiCad |
+| [ph-meter](https://github.com/Gsisafk/ph-meter) | Arduino Nano digital pH meter with TFT, encoder, HC-05 Bluetooth and 3-point calibration | KiCad, Arduino |
+| [esp32-mqtt-pause-resume](https://github.com/Gsisafk/esp32-mqtt-pause-resume) | ESP32 mains-loss controller that pauses/resumes Bambu A1 prints over local MQTT | ESP32, MQTT |
+
+## Tools
+
+`KiCad` `STM32CubeMX` `Arduino` `ESP32` `Verilog` `Vivado` `Icarus Verilog` `C` `Python`
