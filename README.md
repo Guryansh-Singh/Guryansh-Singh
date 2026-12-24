@@ -6,17 +6,17 @@ Electronics and embedded systems projects: PCB design in KiCad, microcontroller 
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| [led-matrix-hourglass](https://github.com/Gsisafk/led-matrix-hourglass) | Arduino Nano + 5x7 LED matrix board and firmware with POV, hourglass and puzzle modes | KiCad, Arduino |
-| [stm32f103-dev-board](https://github.com/Gsisafk/stm32f103-dev-board) | Custom STM32F103C8T6 dev board with TFT, rotary encoder and RGB LED, plus menu UI firmware | KiCad, STM32 HAL |
-| [power-supply](https://github.com/Gsisafk/power-supply) | BL8530 boost power supply board with two schematic revisions | KiCad |
-| [ph-meter](https://github.com/Gsisafk/ph-meter) | Arduino Nano digital pH meter with TFT, encoder, HC-05 Bluetooth and 3-point calibration | KiCad, Arduino |
-| [esp32-mqtt-pause-resume](https://github.com/Gsisafk/esp32-mqtt-pause-resume) | ESP32 mains-loss controller that pauses/resumes Bambu A1 prints over local MQTT | ESP32, MQTT |
+| [led-matrix-hourglass](https://github.com/Guryansh-Singh/led-matrix-hourglass) | Arduino Nano + 5x7 LED matrix board and firmware with POV, hourglass and puzzle modes | KiCad, Arduino |
+| [stm32f103-dev-board](https://github.com/Guryansh-Singh/stm32f103-dev-board) | Custom STM32F103C8T6 dev board with TFT, rotary encoder and RGB LED, plus menu UI firmware | KiCad, STM32 HAL |
+| [power-supply](https://github.com/Guryansh-Singh/power-supply) | BL8530 boost power supply board with two schematic revisions | KiCad |
+| [ph-meter](https://github.com/Guryansh-Singh/ph-meter) | Arduino Nano digital pH meter with TFT, encoder, HC-05 Bluetooth and 3-point calibration | KiCad, Arduino |
+| [esp32-mqtt-pause-resume](https://github.com/Guryansh-Singh/esp32-mqtt-pause-resume) | ESP32 mains-loss controller that pauses/resumes Bambu A1 prints over local MQTT | ESP32, MQTT |
 
 ## Work in Progress
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| [RISC-V-ASCON](https://github.com/Gsisafk/RISC-V-ASCON) | RV32E pipelined processor with an experimental ASCON accelerator. **Work in progress — the ASCON engine has not been verified or tested yet.** | Verilog, Vivado |
+| [RISC-V-ASCON](https://github.com/Guryansh-Singh/RISC-V-ASCON) | RV32E pipelined processor with an experimental ASCON accelerator. **Work in progress — the ASCON engine has not been verified or tested yet.** | Verilog, Vivado |
 
 ## Tools
 
